@@ -12,6 +12,7 @@ import Demo2 from '../apidemo/Demo2'
 import Demo3 from '../apidemo/Demo3'
 import Demo4 from '../apidemo/Demo4'
 import DemoLocal from '../storagedemo/DemoLocal'
+import DemoSession from '../storagedemo/DemoSession'
 
 export default function NavBar() {
   return (
@@ -29,7 +30,9 @@ export default function NavBar() {
        <Link to="/demo2">API Demo 2</Link>
        <Link to="/demo3">API Demo 3</Link>
        <Link to="/demo4">API Demo 4</Link>
+
        <Link to="/demolocal">Local Storage Demo</Link>
+       <Link to="/demosession">Session Storage Demo</Link>
 
       </nav>
     
@@ -49,6 +52,7 @@ export default function NavBar() {
 
 
       <Route path="/demolocal" element={<DemoLocal/>}/>
+      <Route path="/demosession" element={<DemoSession/>}/>
 
       </Routes>
 
