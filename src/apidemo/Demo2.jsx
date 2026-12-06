@@ -30,7 +30,7 @@ export default function Demo2()
 
   return (
     <div>
-               <h3>API Demo 2</h3>
+                 <h3>API Demo - fetch try catch</h3>
 
           {  data.length>0 ?  (
                 <table align='center' border={1}>

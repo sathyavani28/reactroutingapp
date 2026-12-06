@@ -13,7 +13,7 @@ export default function Demo1()
               
   return (
     <div>
-               <h3>API Demo 1</h3>
+               <h3>API Demo - fetch then catch</h3>
 
                  <table align='center' border={1}>
                   <tr>
